@@ -1,9 +1,8 @@
-import React from 'react'
-
-function users() {
-  return (
-    <div>users</div>
-  )
+export interface Users {
+  id: number;
+  name: string;
+  email: string;
+  role: string;
+  isActive: boolean;
+  skills: string[];
 }
-
-export default users
